@@ -25,14 +25,19 @@
   in {
     packages = forAllSystems (system: let
       pkgs = import nixpkgs {inherit system;};
-    in {
-      libratbag-git = import ./libratbag-git.nix {
+      libratbag-git = import ./llibratbag-git.nix {
         inherit pkgs;
         src = libratbag-src;
       };
-      piper-git = import ./piper-git.nix {
+      piper-git = import ./ppiper-git.nix {
         inherit pkgs;
         src = piper-src;
+      };
+    in {
+      inherit libratbag-git piper-git;
+      default = pkgs.symlinkJoin {
+        name = "libratbag-piper-git";
+        paths = [libratbag-git piper-git];
       };
     });
   };
