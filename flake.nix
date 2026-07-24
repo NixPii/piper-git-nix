@@ -25,11 +25,11 @@
   in {
     packages = forAllSystems (system: let
       pkgs = import nixpkgs {inherit system;};
-      libratbag-git = import ./llibratbag-git.nix {
+      libratbag-git = import ./libratbag-git.nix {
         inherit pkgs;
         src = libratbag-src;
       };
-      piper-git = import ./ppiper-git.nix {
+      piper-git = import ./piper-git.nix {
         inherit pkgs;
         src = piper-src;
       };
