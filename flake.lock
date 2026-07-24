@@ -1,0 +1,61 @@
+{
+  "nodes": {
+    "libratbag-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1784467861,
+        "narHash": "sha256-vlo3RfpLJQTw7P5Bmopl8vi4nDrY9OwNM6tVja+scq8=",
+        "owner": "libratbag",
+        "repo": "libratbag",
+        "rev": "03afbe49f30a4fd18d830530685804eb3bd57c39",
+        "type": "github"
+      },
+      "original": {
+        "owner": "libratbag",
+        "repo": "libratbag",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1784796856,
+        "narHash": "sha256-wWFrV5/Qbm+lyt5x20E/bSbfJiGKMo4RCxZV8cl/WZI=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "e2587caef70cea85dd97d7daab492899902dbf5d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "piper-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1784647664,
+        "narHash": "sha256-0PLf8YZmEV1SQcEMEa0fm9GZkrD8jvtNG+iIeqRkJJw=",
+        "owner": "libratbag",
+        "repo": "piper",
+        "rev": "452f46ce861948cacdf0f7948964e67a29d027b9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "libratbag",
+        "repo": "piper",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "libratbag-src": "libratbag-src",
+        "nixpkgs": "nixpkgs",
+        "piper-src": "piper-src"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
