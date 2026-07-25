@@ -65,7 +65,7 @@ in {
 
 
 ## ⁉️ FAQ & Troubleshooting 
-### Why does this project exist?**
+### Why does this project exist?
 Upstream releases are tagged relatively infrequently. Because of this, newer mice and other recently supported devices may not be included in the device files shipped with the latest stable release. This flake makes it easier to use newer versions of `libratbag` and `piper` directly from their upstream `master` branches while still managing them through Nix. 
 ### Why Nix specifically?
 Simply put: I use NixOS. Git versions of `libratbag` and `piper` are already easy to obtain on many other Linux distributions. If those packages are outdated, compiling them manually is usually straightforward. On NixOS, replacing the packaged source while keeping everything integrated with the existing NixOS module and package system requires a little more work. This flake provides a convenient and reusable way to do that. 
@@ -96,7 +96,7 @@ This is a personal side project that I maintain in my free time alongside my stu
 First, confirm that `ratbagd` is running and that your device is visible to `libratbag: 
 ```bash
  systemctl status ratbagd
-  ratbagctl list
+ ratbagctl list
   ```
  If the device is not listed, check whether support has already been added upstream. Some devices may also require additional udev rules or may not yet be supported by `libratbag`. 
 ### Is this project officially supported by the Piper or libratbag maintainers? 
