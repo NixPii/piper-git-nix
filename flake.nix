@@ -28,10 +28,12 @@
       libratbag-git = import ./libratbag-git.nix {
         inherit pkgs;
         src = libratbag-src;
+        rev = libratbag-src.shortRev or libratbag-src.rev or "dirty";
       };
       piper-git = import ./piper-git.nix {
         inherit pkgs;
         src = piper-src;
+        rev = piper-src.shortRev or piper-src.rev or "dirty";
       };
     in {
       inherit libratbag-git piper-git;

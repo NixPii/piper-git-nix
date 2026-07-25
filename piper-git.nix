@@ -3,7 +3,7 @@
   src,
 }:
 pkgs.piper.overrideAttrs (old: {
-  version = "git-${src.shortRev or "dirty"}";
+  version = "git-${if src ? shortRev then src.shortRev else "git"}";
   inherit src;
   doCheck = false;
 })
