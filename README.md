@@ -93,7 +93,7 @@ nh os switch --update
 ### Why is the packaged revision a few days behind upstream? 
 This is a personal side project that I maintain in my free time alongside my studies. Updates may occasionally lag a few days behind upstream `master`. The flake lock file still pins each update to a specific commit, so builds remain fixed until the input is updated. 
 ### Piper does not detect my mouse. What should I check? 
-First, confirm that `ratbagd` is running and that your device is visible to `libratbag: 
+First, confirm that `ratbagd` is running and that your device is visible to `libratbag`: 
 ```bash
  systemctl status ratbagd
  ratbagctl list
