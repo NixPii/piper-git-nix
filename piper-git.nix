@@ -1,7 +1,7 @@
 {
   pkgs,
   src,
-  lib,
+  lib ? pkgs.lib,
   ...
 }:
 pkgs.piper.overrideAttrs (old: {
