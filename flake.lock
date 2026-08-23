@@ -3,11 +3,11 @@
     "libratbag-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1784467861,
-        "narHash": "sha256-vlo3RfpLJQTw7P5Bmopl8vi4nDrY9OwNM6tVja+scq8=",
+        "lastModified": 1787073071,
+        "narHash": "sha256-8V/LIki/tI/9Wi6kuFJp6k1p+moMh8Gc8RNP1BUlZO8=",
         "owner": "libratbag",
         "repo": "libratbag",
-        "rev": "03afbe49f30a4fd18d830530685804eb3bd57c39",
+        "rev": "b8d4d3ca1f4d6b23c664ffee2888b8eb669bee21",
         "type": "github"
       },
       "original": {
@@ -18,11 +18,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1786106723,
-        "narHash": "sha256-zDSUbpoeo/9ZmD2+wXnzxoo1+uhL8vxc0b8yuYMKYq0=",
+        "lastModified": 1787360063,
+        "narHash": "sha256-dt4WdcvsA8/RCe+VZZwqU0X+XMM3wBbGCWA0/sFWzGo=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "f13ff45afd1bb73e640eaa08a7066dbed07e3238",
+        "rev": "2c423e03bbafcff28bfadc6781a4a8257f205cb5",
         "type": "github"
       },
       "original": {
@@ -35,11 +35,11 @@
     "piper-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1784647664,
-        "narHash": "sha256-0PLf8YZmEV1SQcEMEa0fm9GZkrD8jvtNG+iIeqRkJJw=",
+        "lastModified": 1786558741,
+        "narHash": "sha256-oGa0NXgoiVYadCAB5cnQYrjh3KIVWhTxsSYaB4TVZSA=",
         "owner": "libratbag",
         "repo": "piper",
-        "rev": "452f46ce861948cacdf0f7948964e67a29d027b9",
+        "rev": "5d3c8845b55643595ccb8029dfa5c7a2fb079e77",
         "type": "github"
       },
       "original": {
